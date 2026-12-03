@@ -362,3 +362,15 @@ footer>p{color:var(--muted-l);font-size:13px;margin-top:28px}
 .sup-name{margin-top:14px;font-size:13px;font-weight:900;display:flex;justify-content:space-between;align-items:center;gap:10px}
 .sup-name span{font-family:'Archivo',sans-serif;background:rgba(13,21,38,.85);color:#fff;padding:2px 9px;border-radius:999px;font-size:12px}
 .support-note{margin-top:30px;font-size:13px;color:var(--muted-l)}
+
+/* Support board: size tiers (super-chat style) */
+.board{grid-auto-flow:dense}
+.sup-card.t3000,.sup-card.t5000{padding:34px 24px 20px}
+.sup-card.t3000 .sup-msg,.sup-card.t5000 .sup-msg{font-size:18px}
+.sup-card.t10000 .sup-msg,.sup-card.t30000 .sup-msg{font-size:20px}
+.sup-card.t50000 .sup-msg{font-size:24px;line-height:1.7}
+.sup-card.t50000 .sup-name{font-size:15px}
+@media (min-width:761px){
+  .sup-card.t10000,.sup-card.t30000{grid-column:span 2;padding:38px 28px 22px}
+  .sup-card.t50000{grid-column:span 2;padding:44px 32px 26px}
+}
