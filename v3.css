@@ -76,8 +76,8 @@ button{font:inherit}
 .hb-cta{margin-left:auto;background:var(--yellow);color:var(--ink);font-weight:900;text-decoration:none;padding:15px 28px;border-radius:999px;transition:transform .3s var(--ease),background .3s}
 .hb-cta:hover{background:#fff;transform:translateY(-2px)}
 .slide-bars{display:flex;gap:8px;flex-basis:100%}
-.slide-bars .bar{display:block;width:44px;height:3px;background:#ffffff45}
-.slide-bars .bar.is-active{background:var(--yellow)}
+.slide-bars .bar{display:block;width:44px;height:17px;padding:7px 0;border:0;background:#ffffff45;background-clip:content-box;cursor:pointer}
+.slide-bars .bar.is-active{background:var(--yellow);background-clip:content-box}
 .hero-credit{position:absolute;top:110px;left:clamp(22px,5vw,72px);z-index:2;font-size:12px;letter-spacing:.2em;color:#ffffffb3}
 
 /* --- Ticker --- */

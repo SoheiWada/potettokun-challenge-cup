@@ -42,7 +42,12 @@ if (reduceMotion || seen) {
 
 /* --- Generic crossfade slideshow --- */
 function slideshow(slideEls, barEls, intervalMs, onShow) {
-  if (slideEls.length < 2 || reduceMotion) return { stop() {}, start() {} };
+  if (slideEls.length < 2 || reduceMotion) return { stop() {}, start() {}, show(next) {
+    const i = ((next % slideEls.length) + slideEls.length) % slideEls.length;
+    slideEls.forEach((el, k) => el.classList.toggle('is-active', k === i));
+    barEls?.forEach((el, k) => el.classList.toggle('is-active', k === i));
+    onShow?.(i);
+  } };
   let current = 0, timer = null;
   const show = next => {
     slideEls[current].classList.remove('is-active');
@@ -72,6 +77,9 @@ const heroApi = slideshow(
   [...document.querySelectorAll('.hslide')],
   [...document.querySelectorAll('.hero .bar')], 6500);
 watchVisibility(document.querySelector('.hero'), heroApi);
+document.querySelectorAll('.hero .bar').forEach((bar, i) => {
+  bar.addEventListener('click', () => { heroApi.stop(); heroApi.show(i); heroApi.start(); });
+});
 
 /* Respect: auto-advance + dots + counter */
 const rSlides = [...document.querySelectorAll('.rslide')];
