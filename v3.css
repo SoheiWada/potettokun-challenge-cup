@@ -27,7 +27,7 @@ button{font:inherit}
 .preloader.done{transform:translateY(-101%)}
 .preloader.gone{display:none}
 .pre-inner{text-align:center;padding:20px}
-.pre-inner img{width:min(420px,72vw);margin:0 auto;animation:preFade 1s var(--ease) both}
+.pre-inner img{width:min(420px,72vw);margin:0 auto;background:#fff;padding:18px 22px;border-radius:20px;box-shadow:0 16px 40px rgba(0,0,0,.4);animation:preFade 1s var(--ease) both}
 .pre-slogan{margin-top:26px;color:#fff;font-weight:900;font-size:clamp(1.3rem,3.4vw,2rem);letter-spacing:.22em}
 .pre-slogan span{display:inline-block;opacity:0;transform:translateY(18px);animation:preRise .7s var(--ease) forwards}
 .pre-slogan span:nth-child(1){animation-delay:.15s}.pre-slogan span:nth-child(2){animation-delay:.22s}
@@ -62,7 +62,7 @@ button{font:inherit}
 @keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.07)}}
 .hero-slides:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,21,38,.42),rgba(13,21,38,.08) 38%,rgba(13,21,38,.78) 82%)}
 .hero-main{position:relative;z-index:2;padding:0 clamp(22px,5vw,72px);max-width:900px}
-.hero-logo{width:min(300px,52vw);margin-bottom:18px;background:#fff;padding:14px 18px;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.hero-logo{width:min(300px,52vw);margin-bottom:18px;filter:drop-shadow(0 6px 24px rgba(0,0,0,.35))}
 .hero-title{font-size:clamp(3.4rem,9.5vw,8rem);font-weight:900;line-height:1.12;letter-spacing:.01em}
 .hero-title em{font-style:normal;color:var(--yellow)}
 .hero-message{margin-top:20px;font-size:clamp(1.05rem,2vw,1.4rem);font-weight:700}
