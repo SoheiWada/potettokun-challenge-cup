@@ -63,7 +63,7 @@ button{font:inherit}
 .hero-slides:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,21,38,.42),rgba(13,21,38,.08) 38%,rgba(13,21,38,.78) 82%)}
 .hero-main{position:relative;z-index:2;padding:0 clamp(22px,5vw,72px);max-width:900px}
 .hero-logo{width:min(300px,52vw);margin-bottom:18px;filter:drop-shadow(0 6px 24px rgba(0,0,0,.35))}
-.hero-title{font-size:clamp(3.4rem,9.5vw,8rem);font-weight:900;line-height:1.12;letter-spacing:.01em}
+.hero-title{font-size:clamp(2.5rem,7.6vw,6.3rem);font-weight:900;line-height:1.18;letter-spacing:.01em}
 .hero-title em{font-style:normal;color:var(--yellow)}
 .hero-message{margin-top:20px;font-size:clamp(1.05rem,2vw,1.4rem);font-weight:700}
 .hero-board{position:relative;z-index:2;margin-top:38px;border-top:1px solid #ffffff38;
